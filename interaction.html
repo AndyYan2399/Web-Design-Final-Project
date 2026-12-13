@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interaction &amp; layout | Andy Yan</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to projects</a>
+  <header class="wrap masthead">
+    <a class="name" href="index.html">Andy Yan</a>
+    <nav aria-label="Portfolio sections">
+      <a href="index.html">Personal &amp; interest</a>
+      <a href="interaction.html" aria-current="page">Interaction &amp; layout</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main">
+    <div class="intro">
+      <h1>Interaction &amp; layout</h1>
+      <p>Two class projects let me explore how a page changes when someone clicks a button or reads it on a smaller screen.</p>
+    </div>
+      <article class="project">
+        <div class="description">
+          <p class="type">Interactive website</p>
+          <h2>Campus Plate</h2>
+          <p>I made Campus Plate for students who want to waste less food. On the homepage, a button brings up one small tip at a time. I used jQuery to cycle through four suggestions so a student can get an idea while looking at the lunch photos.</p>
+          <a class="project-link" href="https://i6.cims.nyu.edu/~ty2399/campus-plate-final/">Visit Campus Plate <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure>
+          <a class="preview" href="images/campus.jpg" aria-label="Open larger image: Campus Plate homepage with the first food-saving tip visible">
+            <img src="images/campus.jpg" alt="Campus Plate homepage with the first food-saving tip visible">
+          </a>
+          <figcaption>Home page · Bootstrap and jQuery</figcaption>
+        </figure>
+      </article>
+      <article class="project">
+        <div class="description">
+          <p class="type">Tutorial exercise</p>
+          <h2>Flexbox in practice</h2>
+          <p>In the Interneting Is Hard tutorial, I used the same five tiles to try different layouts. Changing their CSS order moved tile 5 to the front. At desktop width three tiles fit across, while a phone shows one per row. The HTML stays the same at both sizes.</p>
+        </div>
+        <div class="comparison">
+        <figure>
+          <a class="preview" href="images/flex-wide.jpg" aria-label="Open larger image: Desktop grid showing tiles five, two, three, four and one">
+            <img src="images/flex-wide.jpg" alt="Desktop grid showing tiles five, two, three, four and one">
+          </a>
+          <figcaption>Desktop · Two rows</figcaption>
+        </figure>
+        <figure>
+          <a class="preview" href="images/flex-narrow.jpg" aria-label="Open larger image: Phone view showing tiles five and two stacked vertically">
+            <img src="images/flex-narrow.jpg" alt="Phone view showing tiles five and two stacked vertically">
+          </a>
+          <figcaption>Phone · One column</figcaption>
+        </figure>
+        </div>
+      </article>
+  </main>
+  <footer class="wrap">
+    <span>Andy Yan · NYU</span>
+    <a href="index.html">← Personal &amp; interest</a>
+  </footer>
+</body>
+</html>
